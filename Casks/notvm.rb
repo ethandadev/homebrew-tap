@@ -1,6 +1,6 @@
 cask "notvm" do
-  version "0.4.0"
-  sha256 "444f11a74ee76833fb7bce6777ff52e707ee621d80150bdc947b4dc18325c02f"
+  version "0.5.0"
+  sha256 "2e52ca70cfc4d0a143563908e8683dead267436070762c6d16237b152d7425a5"
 
   url "https://github.com/ethandadev/notvm/releases/download/v#{version}/notvm-#{version}.dmg"
   name "notvm"
