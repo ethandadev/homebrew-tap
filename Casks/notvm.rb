@@ -1,6 +1,6 @@
 cask "notvm" do
-  version "0.5.0"
-  sha256 "2e52ca70cfc4d0a143563908e8683dead267436070762c6d16237b152d7425a5"
+  version "0.6.0"
+  sha256 "635156219cb47268309f7349e920efbe41fbe6f3165ec963dbe7ef7184728f3a"
 
   url "https://github.com/ethandadev/notvm/releases/download/v#{version}/notvm-#{version}.dmg"
   name "notvm"
@@ -12,6 +12,7 @@ cask "notvm" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
